@@ -1,4 +1,4 @@
-# Hi, I'm myosotis 👋
+# Hi, I'm 0w0d 👋
 
 ##  About me
 
